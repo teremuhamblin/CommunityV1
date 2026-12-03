@@ -1,118 +1,120 @@
-## Overview and Purpose
+# Code de Conduite de la Communauté GitHub
 
-Millions of developers across the world host millions of projects—both open and closed source—on GitHub. We're fortunate to be able to play a part in enabling collaboration across the developer community every day, which is a responsibility we don’t take lightly. Together, we all have the exciting opportunity to make this a community we can be proud of.
+## Aperçu et Objectif
 
-GitHub Community, powered by GitHub Discussions, is intended to be a place for further collaboration, support, and brainstorming. This is a civilized place for connecting with other users, learning new skills, sharing feedback and ideas, and finding all the support you need for your GitHub projects. By participating in GitHub Community, you are agreeing to the same [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) and [GitHub Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) that apply to GitHub.com, as well as this GitHub Community-specific Code of Conduct.
+Des millions de développeurs à travers le monde hébergent des millions de projets — open source comme closed source — sur GitHub. Nous avons la chance de pouvoir contribuer chaque jour à faciliter la collaboration au sein de la communauté des développeurs, une responsabilité que nous ne prenons pas à la légère. Ensemble, nous avons tous l'opportunité passionnante de faire de cette communauté une communauté dont nous pourrons être fiers.
 
-With this Code of Conduct, we hope to help you understand how best to collaborate in GitHub Community, what you can expect from moderators, and what type of actions or content may result in temporary or permanent suspension from community participation. We will investigate any abuse reports and may moderate public content within GitHub Community that we determine to be in violation of either the GitHub Terms of Service or this Code of Conduct.
+GitHub Community, propulsé par GitHub Discussions, est conçu comme un lieu de collaboration, d'assistance et de brainstorming. C'est un espace civilisé pour se connecter avec d'autres utilisateurs, apprendre de nouvelles compétences, partager des retours d'expérience et des idées, et trouver tout le soutien nécessaire pour vos projets GitHub. En participant à GitHub Community, vous acceptez les mêmes [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) et [Politiques d'Utilisation Acceptable de GitHub](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) qui s'appliquent à GitHub.com, ainsi que le présent Code de Conduite spécifique à GitHub Community.
 
-Our diverse user base brings different perspectives, ideas, and experiences, and ranges from people who created their first "Hello World" project last week to the most well-known software developers in the world. We are committed to making GitHub an environment that welcomes all the different voices and perspectives our community has to offer, while maintaining a safe place for developers to do their best work.
+Avec ce Code de Conduite, nous espérons vous aider à comprendre comment collaborer au mieux au sein de GitHub Community, à quoi vous attendre des modérateurs, et quels types d'actions ou de contenus peuvent entraîner une suspension temporaire ou permanente de la participation à la communauté. Nous enquêterons sur tout signalement d'abus et pourrons modérer les contenus publics au sein de GitHub Community que nous jugerons en violation des Conditions d'Utilisation de GitHub ou du présent Code de Conduite.
 
-## Pledge
+Notre base d'utilisateurs diversifiée apporte des perspectives, des idées et des expériences variées, allant des personnes ayant créé leur premier projet « Hello World » la semaine dernière aux développeurs de logiciels les plus renommés au monde. Nous nous engageons à faire de GitHub un environnement qui accueille toutes les voix et perspectives que notre communauté a à offrir, tout en maintenant un espace sûr permettant aux développeurs de donner le meilleur d'eux-mêmes.
 
-In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in GitHub Community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
+## Engagement
 
-## Standards
+Dans le but de favoriser un environnement ouvert et accueillant, nous, contributeurs et mainteneurs, nous engageons à faire de la participation à GitHub Community une expérience exempte de harcèlement pour tous, sans distinction d'âge, de corpulence, de handicap, d'origine ethnique, d'identité et d'expression de genre, de niveau d'expérience, de nationalité, d'apparence physique, de race, de religion ou d'identité et d'orientation sexuelles.
 
-Treat GitHub Community with respect. We are a shared resource — a place to share skills, knowledge, and interests through ongoing conversation.
+## Normes
 
-The following are not hard and fast rules, merely aids to the human judgment of our community. Use these guidelines to keep this a clean, well-lighted place for civilized public discourse.
+Traitez GitHub Community avec respect. Nous sommes une ressource partagée — un lieu d'échange de compétences, de connaissances et d'intérêts à travers des conversations continues.
 
-### _Best Practices for Maintaining a Strong Community_
+Les éléments suivants ne sont pas des règles strictes et immuables, mais simplement des aides au jugement humain de notre communauté. Utilisez ces lignes directrices pour maintenir cet espace propre et éclairé, propice à un discours public civilisé.
 
-The primary purpose of the GitHub community is to collaborate on software projects. We are committed to maintaining a community where users are free to express themselves and challenge one another's ideas, both technical and otherwise. At the same time, it's important that users remain respectful and allow space for others to contribute openly. In order to foster both a safe and productive environment, we encourage our community members to look to these guidelines to inform how they interact on our platform. Below, you’ll find some suggestions for how to have successful interactions as a valued member of the GitHub community.
+### _Bonnes Pratiques pour Maintenir une Communauté Forte_
 
-- Engage with consideration and respect.
+L'objectif principal de la communauté GitHub est de collaborer sur des projets logiciels. Nous nous engageons à maintenir une communauté où les utilisateurs sont libres de s'exprimer et de challenger les idées des autres, qu'elles soient techniques ou non. Parallèlement, il est important que les utilisateurs restent respectueux et laissent de l'espace aux autres pour contribuer ouvertement. Afin de favoriser un environnement à la fois sûr et productif, nous encourageons les membres de notre communauté à s'appuyer sur ces lignes directrices pour guider leurs interactions sur notre plateforme. Vous trouverez ci-dessous quelques suggestions pour réussir vos interactions en tant que membre apprécié de la communauté GitHub.
 
-     - **Be welcoming and open-minded** - New users join our community each day. Some are well-established developers, while others are just beginning. Be open to other ideas and experience levels. Make room for opinions other than your own and be welcoming to new collaborators and those just getting started.
+- Interagissez avec considération et respect.
 
-     - **Be respectful** - Working in a collaborative environment means disagreements may happen. But remember to criticize ideas, not people. Share thoughtful, constructive criticism and be courteous to those you interact with. If you’re unable to engage respectfully, consider taking a step back or using some of our moderation tools to deescalate a tense situation.
+     - **Soyez accueillant et ouvert d'esprit** - De nouveaux utilisateurs rejoignent notre communauté chaque jour. Certains sont des développeurs confirmés, d'autres débutent tout juste. Soyez ouvert aux autres idées et niveaux d'expérience. Faites de la place pour des opinions différentes des vôtres et accueillez chaleureusement les nouveaux collaborateurs et ceux qui commencent tout juste.
 
-     - **Be empathetic** - GitHub is a global community with people from a wide variety of backgrounds and perspectives, many of which may not be your own. Try to put yourself in others’ shoes and understand their feelings before you address them. Do your best to help make GitHub a community where others feel safe to make contributions, participate in discussions, and share different ideas.  
+     - **Soyez respectueux** - Travailler dans un environnement collaboratif implique que des désaccords peuvent survenir. Mais rappelez-vous : critiquez les idées, pas les personnes. Partagez des critiques constructives et réfléchies, et soyez courtois envers ceux avec qui vous interagissez. Si vous ne parvenez pas à interagir respectueusement, envisagez de prendre du recul ou d'utiliser certains de nos outils de modération pour désamorcer une situation tendue.
 
-- Contribute in a positive and constructive way.
-  - **Improve the discussion.** Help us make this a great place for discussion by always working to improve the discussion in some way, however small. If you are not sure your post adds to the conversation, think over what you want to say and try again later.
+     - **Faites preuve d'empathie** - GitHub est une communauté mondiale composée de personnes aux parcours et perspectives très variés, dont beaucoup diffèrent des vôtres. Efforcez-vous de vous mettre à la place des autres et de comprendre leurs sentiments avant de leur répondre. Faites de votre mieux pour aider GitHub à rester une communauté où chacun se sent en sécurité pour contribuer, participer aux discussions et partager des idées différentes.
 
-    The topics discussed here matter to us, and we want you to act as if they matter to you, too. Be respectful of the topics and the people discussing them, even if you disagree with some of what is being said.
-  - **Be clear and stay on topic.** GitHub Community is for collaboration, sharing ideas, and helping each other get stuff done. Off-topic comments are a distraction (sometimes welcome, but usually not) from getting work done and being productive. Staying on topic helps produce positive and productive discussions.
+- Contribuez de manière positive et constructive.
+  - **Améliorez la discussion.** Aidez-nous à faire de cet espace un excellent lieu d'échange en travaillant toujours à améliorer la discussion d'une manière ou d'une autre, aussi minime soit-elle. Si vous n'êtes pas certain que votre publication enrichit la conversation, réfléchissez à ce que vous voulez dire et réessayez plus tard.
 
-    This applies to sharing links, as well. Any links shared in GitHub Community discussions should be shared with the intent of providing relevant and appropriate information. Links should not be posted to simply drive traffic or attention to a site. Links should always be accompanied by a full explanation of the content and purpose of the link. Posting links, especially unsolicited ones, without relevant and valuable context can come across as advertising or serving even more malicious purposes.
+    Les sujets abordés ici comptent pour nous, et nous souhaitons que vous agissiez comme s'ils comptaient également pour vous. Soyez respectueux des sujets et des personnes qui en discutent, même si vous n'êtes pas d'accord avec certains propos tenus.
+  - **Soyez clair et restez dans le sujet.** GitHub Community est un espace de collaboration, de partage d'idées et d'entraide pour avancer efficacement. Les commentaires hors sujet constituent une distraction (parfois bienvenue, mais généralement pas) qui freine l'accomplissement du travail et la productivité. Rester dans le sujet contribue à produire des discussions positives et productives.
 
-  - **Share mindfully.** When asking others to give you feedback or collaborate on a project, only share valuable and relevant resources to provide context. Don't post links that don't add value to the discussion, and don't post unsolicited links to your own projects or sites on other user's threads.
+    Cela s'applique également au partage de liens. Tout lien partagé dans les discussions de GitHub Community doit l'être dans l'intention de fournir des informations pertinentes et appropriées. Les liens ne doivent pas être publiés simplement pour générer du trafic ou attirer l'attention sur un site. Les liens doivent toujours être accompagnés d'une explication complète de leur contenu et de leur objectif. Publier des liens, surtout non sollicités, sans contexte pertinent et utile peut être perçu comme de la publicité ou servir des objectifs encore plus malveillants.
 
-    Additionally, don't share sensitive information. This includes your own email address. We don't allow the sharing of such information in GitHub Community, as it can create security and privacy risks for the poster, as well as other users. If you'd like to invite other GitHub users to collaborate on a project or work with you, share a link to the repository in which the project you are working on exists. By sharing the link to your project repo - with some information on what your project is and what kind of help or feedback you're looking for - you can invite others to collaborate with you via issues or pull requests without having to share your private information. You can also add others as outside collaborators on your project repo to give them special permissions to help you develop your project.
-  - **Keep it tidy.** Make the effort to put things in the right place, so that we can spend more time discussing and less time cleaning up. So:
-    - Don’t start a discussion in the wrong category.
-    - Don’t cross-post the same thing in multiple discussions.
-    - Don’t post no-content replies.
-    - Don't "bump" posts, unless you have new and relevant information to share.
-    - Don’t divert a discussion by changing it midstream.
+  - **Partagez avec discernement.** Lorsque vous demandez à d'autres personnes de vous faire un retour ou de collaborer sur un projet, ne partagez que des ressources précieuses et pertinentes pour fournir du contexte. Ne publiez pas de liens qui n'apportent aucune valeur à la discussion, et ne publiez pas de liens non sollicités vers vos propres projets ou sites sur les fils de discussion d'autres utilisateurs.
 
-    Rather than posting “+1” or “Agreed”, use the upvote button. Rather than taking an existing discussion in a radically different direction, open a new discussion.
+    De plus, ne partagez pas d'informations sensibles. Cela inclut votre propre adresse e-mail. Nous n'autorisons pas le partage de telles informations dans GitHub Community, car cela peut créer des risques de sécurité et de confidentialité pour l'auteur de la publication, ainsi que pour les autres utilisateurs. Si vous souhaitez inviter d'autres utilisateurs GitHub à collaborer sur un projet ou à travailler avec vous, partagez un lien vers le dépôt dans lequel se trouve votre projet. En partageant le lien vers le dépôt de votre projet — avec quelques informations sur ce qu'est votre projet et sur le type d'aide ou de retour que vous recherchez — vous pouvez inviter d'autres personnes à collaborer avec vous via des issues ou des pull requests sans avoir à partager vos informations privées. Vous pouvez également ajouter d'autres personnes comme collaborateurs externes sur le dépôt de votre projet pour leur accorder des permissions spéciales vous aidant à développer votre projet.
+  - **Gardez les choses en ordre.** Faites l'effort de placer les choses au bon endroit, afin que nous puissions passer plus de temps à discuter et moins de temps à nettoyer. Ainsi :
+    - Ne démarrez pas une discussion dans la mauvaise catégorie.
+    - Ne publiez pas la même chose en multiposte dans plusieurs discussions.
+    - Ne publiez pas de réponses sans contenu.
+    - Ne « remontez » pas (bump) les publications, sauf si vous avez des informations nouvelles et pertinentes à partager.
+    - Ne détournez pas une discussion en changeant de sujet en cours de route.
 
-- Be trustworthy.
-  - **Always be honest.** Don’t knowingly share incorrect information or intentionally mislead other GitHub Community participants. If you don’t know the answer to someone’s question but still want to help, you can try helping them research or find resources instead. GitHub staff will also be active in GitHub Community, so if you’re unsure of an answer, it’s likely a moderator will be able to help.
+    Plutôt que de publier « +1 » ou « D'accord », utilisez le bouton de vote positif. Plutôt que de prendre une discussion existante dans une direction radicalement différente, ouvrez une nouvelle discussion.
 
-### _What is not Allowed_
+- Soyez digne de confiance.
+  - **Soyez toujours honnête.** Ne partagez pas sciemment d'informations incorrectes et n'induisez pas intentionnellement en erreur les autres participants de GitHub Community. Si vous ne connaissez pas la réponse à la question de quelqu'un mais que vous souhaitez tout de même aider, vous pouvez essayer de l'aider à faire des recherches ou à trouver des ressources. L'équipe GitHub sera également active au sein de GitHub Community ; si vous n'êtes pas sûr d'une réponse, un modérateur pourra probablement vous aider.
 
-GitHub's [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies), which are part of GitHub's [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), set a baseline for what is not allowed on GitHub. Since GitHub Community is on GitHub.com, these terms and restrictions apply to GitHub Community, including the following restrictions:
+### _Ce qui n'est pas Autorisé_
 
-- **Anyone under the age of 13.** If you're a child under the age of 13, you may not have an account on GitHub. GitHub does not knowingly collect information from or direct any of our content specifically to children under 13. If we learn or have reason to suspect that you are a user who is under the age of 13, we will unfortunately have to close your GitHub.com account. We don't want to discourage you from learning to code, but those are the rules. Please see our [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) for information about account termination.
+Les [Politiques d'Utilisation Acceptable](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) de GitHub, qui font partie des [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) de GitHub, établissent une base de ce qui n'est pas autorisé sur GitHub. GitHub Community étant hébergé sur GitHub.com, ces termes et restrictions s'appliquent à GitHub Community, y compris les restrictions suivantes :
 
-- **Creating new account after account restriction.** GitHub's [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) state that "One person or legal entity may maintain no more than one free Account." Additional free accounts created to inquire about flagged or suspended accounts in GitHub will be removed.
+- **Toute personne de moins de 13 ans.** Si vous êtes un enfant de moins de 13 ans, vous ne pouvez pas avoir de compte sur GitHub. GitHub ne collecte pas sciemment d'informations auprès d'enfants de moins de 13 ans et ne dirige aucun de nos contenus spécifiquement vers eux. Si nous apprenons ou avons des raisons de suspecter que vous êtes un utilisateur de moins de 13 ans, nous devrons malheureusement fermer votre compte GitHub.com. Nous ne voulons pas vous décourager d'apprendre à coder, mais telles sont les règles. Veuillez consulter nos [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) pour plus d'informations sur la clôture de compte.
 
-- **Other conduct which could reasonably be considered inappropriate in a professional setting.** GitHub Community is a professional space and should be treated as such.
+- **Création d'un nouveau compte après restriction de compte.** Les [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) de GitHub stipulent que « Une personne physique ou morale ne peut maintenir plus d'un compte gratuit ». Les comptes gratuits supplémentaires créés pour se renseigner sur des comptes signalés ou suspendus sur GitHub seront supprimés.
 
-- **Violation of Terms of Service.** If your GitHub.com account is identified in violation of [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) we will have to close your account.  
+- **Tout autre comportement pouvant raisonnablement être considéré comme inapproprié dans un cadre professionnel.** GitHub Community est un espace professionnel et doit être traité comme tel.
 
-### _Reasonable use of AI generated content_
+- **Violation des Conditions d'Utilisation.** Si votre compte GitHub.com est identifié comme étant en violation des [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), nous devrons fermer votre compte.
 
-We love experimenting with new technologies, and we are especially fond of [GitHub Copilot](https://github.com/features/copilot). But as with all new technology, many of us are still getting accustomed to using generative AI tools the most effectively. Here are important guidelines to follow when using generative AI to answer questions in the community:
+### _Utilisation Raisonnable du Contenu Généré par IA_
 
-  - Take personal responsibility for everything you post.
-  - Read and revise the content before you post it; use your own authentic voice.
-  - Use your expertise as a developer to verify that the answer works and makes sense.
-  - Do not just post AI-generated content verbatim to inflate your reputation or give a false impression of product expertise.
-  - AI tools will often answer in an authoritative tone that sounds like a tech support professional. Be careful not to [mislead other users](https://docs.github.com/en/site-policy/acceptable-use-policies/github-impersonation) into thinking that this authoritative tone means they are receiving an official response from GitHub.
+Nous aimons expérimenter avec les nouvelles technologies, et nous sommes particulièrement attachés à [GitHub Copilot](https://github.com/features/copilot). Mais comme pour toute nouvelle technologie, beaucoup d'entre nous apprennent encore à utiliser les outils d'IA générative de la manière la plus efficace. Voici les lignes directrices importantes à suivre lors de l'utilisation de l'IA générative pour répondre à des questions au sein de la communauté :
 
-Additionally, all of the guidelines listed in the previous section ([Best Practices for Maintaining a Strong Community](https://docs.github.com/en/site-policy/github-terms/github-community-code-of-conduct#best-practices-for-maintaining-a-strong-community)) also apply here.
+  - Assumez la responsabilité personnelle de tout ce que vous publiez.
+  - Lisez et révisez le contenu avant de le publier ; utilisez votre propre voix authentique.
+  - Utilisez votre expertise de développeur pour vérifier que la réponse fonctionne et est pertinente.
+  - Ne publiez pas simplement du contenu généré par IA mot pour mot afin de gonfler votre réputation ou de donner une fausse impression d'expertise produit.
+  - Les outils d'IA répondent souvent sur un ton autoritaire qui sonne comme un professionnel du support technique. Veillez à ne pas [induire les autres utilisateurs en erreur](https://docs.github.com/en/site-policy/acceptable-use-policies/github-impersonation) en leur faisant croire que ce ton autoritaire signifie qu'ils reçoivent une réponse officielle de GitHub.
 
-The community is here for users to build trust through authentic reputations. Not adhering to these guidelines may, in some cases, constitute a Code of Conduct violation. Refer to [the enforcement section](#enforcement) below for more information.
+De plus, toutes les lignes directrices énumérées dans la section précédente ([Bonnes Pratiques pour Maintenir une Communauté Forte](https://docs.github.com/en/site-policy/github-terms/github-community-code-of-conduct#best-practices-for-maintaining-a-strong-community)) s'appliquent également ici.
 
-## Enforcement
+La communauté existe pour que les utilisateurs puissent instaurer la confiance grâce à des réputations authentiques. Le non-respect de ces lignes directrices peut, dans certains cas, constituer une violation du Code de Conduite. Reportez-vous à [la section Application](#application) ci-dessous pour plus d'informations.
 
-### _What GitHub Community Participants Can Do_
+## Application
 
-- **If you see a problem, report it.** Moderators have special authority; they are responsible for this GitHub Community. But so are you. With your help, moderators can be community facilitators, not just janitors or police.
+### _Ce que les Participants de GitHub Community Peuvent Faire_
 
-  When you see bad behavior, don’t reply. It encourages the bad behavior by acknowledging it, consumes your energy, and wastes everyone’s time. You can report a disruptive user or disruptive content to GitHub. For more information, see "[AUTOTITLE](/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam)."
+- **Si vous constatez un problème, signalez-le.** Les modérateurs disposent d'une autorité spéciale ; ils sont responsables de cette GitHub Community. Mais vous l'êtes aussi. Avec votre aide, les modérateurs peuvent être des facilitateurs communautaires, et pas seulement des agents d'entretien ou des policiers.
 
-### Our Responsibilities
+  Lorsque vous constatez un comportement inapproprié, n'y répondez pas. Y répondre encourage le comportement inapproprié en lui accordant de l'attention, consume votre énergie et fait perdre du temps à tout le monde. Vous pouvez signaler un utilisateur perturbateur ou un contenu perturbateur à GitHub. Pour plus d'informations, consultez « [Signaler un abus ou du spam](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) ».
 
-There are a variety of actions that we may take in response to inappropriate behavior or content. It usually depends on the exact circumstances of a particular case. We recognize that sometimes people may say or do inappropriate things for any number of reasons. Perhaps they did not realize how their words would be perceived. Or maybe they just let their emotions get the best of them. Of course, sometimes, there are folks who just want to spam or cause trouble.
+### Nos Responsabilités
 
-Each case requires a different approach, and we try to tailor our response to meet the needs of the situation. We'll review each situation on a case-by-case basis. In each case, we will have a diverse team investigate the content and surrounding facts and respond as appropriate, using this Code of Conduct to guide our decision.
+Il existe une variété d'actions que nous pouvons entreprendre en réponse à des comportements ou contenus inappropriés. Cela dépend généralement des circonstances exactes de chaque cas. Nous reconnaissons que parfois, des personnes peuvent dire ou faire des choses inappropriées pour diverses raisons. Peut-être n'avaient-elles pas réalisé comment leurs propos seraient perçus. Ou peut-être ont-elles simplement laissé leurs émotions prendre le dessus. Bien entendu, il y a parfois des personnes qui souhaitent simplement spammer ou semer la discorde.
 
-Actions we may take in response to a flag or abuse report include, but are not limited to:
-  - Content Removal
-  - Content Blocking
-  - GitHub Account Suspension
-  - GitHub Account Termination
+Chaque cas nécessite une approche différente, et nous nous efforçons d'adapter notre réponse aux besoins de la situation. Nous examinerons chaque situation au cas par cas. Dans chaque cas, une équipe diversifiée enquêtera sur le contenu et les faits environnants et répondra de manière appropriée, en utilisant ce Code de Conduite pour guider notre décision.
 
-GitHub Community moderators who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by other members of the GitHub Community's leadership.
+Les actions que nous pouvons entreprendre en réponse à un signalement comprennent, sans s'y limiter :
+  - Suppression de Contenu
+  - Blocage de Contenu
+  - Suspension de Compte GitHub
+  - Résiliation de Compte GitHub
 
-## Contacting GitHub Staff
+Les modérateurs de GitHub Community qui ne suivent pas ou n'appliquent pas le Code de Conduite de bonne foi peuvent faire face à des répercussions temporaires ou permanentes, déterminées par les autres membres de la direction de la GitHub Community.
 
-If, for any reason, you want to contact GitHub Staff, the Community Managers, Administrators, or Moderators of GitHub Community privately, you can use our [Support contact form](https://support.github.com/contact?tags=docs-community-support). Contacting any member of GitHub Staff via unsolicited mentions or pings, or via channels other than GitHub Community itself, or the Support contact form is strongly discouraged and may be considered a violation of our prohibition against harassment.
+## Contacter l'Équipe GitHub
 
-Let's work together to keep GitHub Community a place where people feel safe to participate by being respectful of them and their time.
+Si, pour quelque raison que ce soit, vous souhaitez contacter en privé le Personnel GitHub, les Community Managers, les Administrateurs ou les Modérateurs de GitHub Community, vous pouvez utiliser notre [formulaire de contact du support](https://support.github.com/contact?tags=docs-community-support). Contacter un membre du Personnel GitHub via des mentions ou des pings non sollicités, ou via des canaux autres que GitHub Community elle-même ou le formulaire de contact du support, est fortement déconseillé et peut être considéré comme une violation de notre interdiction du harcèlement.
 
-## Legal Notices
+Travaillons ensemble pour faire de GitHub Community un lieu où chacun se sent en sécurité pour participer, dans le respect de chacun et de son temps.
 
-Yes, legalese is boring, but we must protect ourselves – and by extension, you and your data – against unfriendly folks. We have a [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), which includes our [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies), and our [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement) describing your (and our) behavior and rights related to content, privacy, and laws. To use this service, you must agree to abide by our [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [GitHub Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and the [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
+## Mentions Légales
 
-This Code of Conduct does not modify our [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)—which includes our [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies)—and is not intended to be a complete list. GitHub retains full discretion under the [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) to remove or restrict any content or accounts for activity that violates those policies, including because it is unlawful, offensive, threatening, libelous, defamatory, pornographic, obscene or otherwise objectionable, or violates any party's intellectual property or our Terms of Service. This Code of Conduct describes when we will exercise that discretion.
+Oui, le jargon juridique est ennuyeux, mais nous devons nous protéger — et par extension, vous protéger ainsi que vos données — contre les personnes mal intentionnées. Nous disposons de [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), qui incluent nos [Politiques d'Utilisation Acceptable](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies), et de notre [Déclaration de Confidentialité](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement) décrivant vos comportements et droits (ainsi que les nôtres) en matière de contenu, de confidentialité et de législation. Pour utiliser ce service, vous devez accepter de respecter nos [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), les [Politiques d'Utilisation Acceptable de GitHub](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) et la [Déclaration de Confidentialité](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
-### Data Retention and Deletion of Data
+Le présent Code de Conduite ne modifie pas nos [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) — qui incluent nos [Politiques d'Utilisation Acceptable](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) — et ne prétend pas constituer une liste exhaustive. GitHub conserve toute latitude, en vertu des [Conditions d'Utilisation](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), pour supprimer ou restreindre tout contenu ou compte en cas d'activité violant ces politiques, notamment lorsqu'elle est illégale, offensante, menaçante, diffamatoire, calomnieuse, pornographique, obscène ou autrement répréhensible, ou qu'elle viole la propriété intellectuelle d'une partie ou nos Conditions d'Utilisation. Le présent Code de Conduite décrit les circonstances dans lesquelles nous exercerons cette latitude.
 
-If you're a GitHub user, you may access, update, alter, or delete your basic user profile information by [editing your user profile](https://github.com/settings/profile) or contacting [GitHub Support](https://support.github.com/contact). We will retain and use your information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements, but barring legal requirements, will delete your full profile (within reason) within 90 days of your request. For more information please see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
+### Conservation et Suppression des Données
+
+Si vous êtes un utilisateur GitHub, vous pouvez accéder à vos informations de profil utilisateur de base, les mettre à jour, les modifier ou les supprimer en [modifiant votre profil utilisateur](https://github.com/settings/profile) ou en contactant le [Support GitHub](https://support.github.com/contact). Nous conserverons et utiliserons vos informations dans la mesure nécessaire pour respecter nos obligations légales, résoudre les litiges et faire respecter nos accords ; mais, sauf obligation légale, nous supprimerons l'intégralité de votre profil (dans des limites raisonnables) dans les 90 jours suivant votre demande. Pour plus d'informations, veuillez consulter la [Déclaration de Confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
